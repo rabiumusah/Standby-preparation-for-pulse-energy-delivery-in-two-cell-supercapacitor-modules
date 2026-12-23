@@ -1,0 +1,2 @@
+# Standby-preparation-for-pulse-energy-delivery-in-two-cell-supercapacitor-modules
+A series supercapacitor module must protect its cells during standby and deliver enough energy before the first loaded cutoff. We derive a rejection bound that maximizes pack energy over voltage-admissible terminal charge splits, and a sufficiency bound that encloses the hold trajectories for one common preparation. 
