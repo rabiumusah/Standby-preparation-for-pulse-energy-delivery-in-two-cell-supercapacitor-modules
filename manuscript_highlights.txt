@@ -1,0 +1,4 @@
+- A terminal charge relaxation of a precharged series supercapacitor module rejects a preparation before balancer sizing.
+- A guarded hold at 2.015 V per cell guarantees 856.45 mJ in the stated model.
+- A mixed capacitance corner breaches the guard when the all-low corner passes.
+- A port-Hamiltonian model links hold dissipation to loaded cell voltages.
